@@ -1,0 +1,7 @@
+*.PrjPcb text eol=crlf
+*.SchDoc binary
+*.PcbDoc binary
+*.SchLib binary
+*.PcbLib binary
+*.IntLib binary
+*.png binary
