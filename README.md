@@ -10,17 +10,13 @@ I designed a two-layer PCB in Altium Designer and hand-soldered the components. 
 
 I split the circuit across two schematic sheets. Both share the same 5 V supply and ground.
 
-### USB-C power input
+| USB-C power input | LM555 timer and LEDs |
+|:---:|:---:|
+| ![USB-C schematic showing separate 5.1 kΩ resistors on CC1 and CC2](images/usb-c.png) | ![LM555 timing circuit driving six parallel LEDs through a shared resistor](images/timer.png) |
 
 Each USB-C configuration pin has its own 5.1 kΩ pull-down so the board can draw power in either plug orientation. The data pins are unused.
 
-![USB-C schematic showing separate 5.1 kΩ resistors on CC1 and CC2](images/usb-c.png)
-
-### LM555 timer and LEDs
-
 I chose the timing resistors and capacitor for a **3 Hz target with a 53% duty cycle**. The six LEDs share one current-limiting resistor. Two capacitors across the timer’s supply help keep the voltage steady as the LEDs switch.
-
-![LM555 timing circuit driving six parallel LEDs through a shared resistor](images/timer.png)
 
 [Timing calculations and component values](documentation/design.md)
 
