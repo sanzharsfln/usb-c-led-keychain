@@ -32,8 +32,6 @@ Some traces split the bottom ground pour into isolated sections. I used vias to 
 
 ## Open the project
 
-Clone the repository or download and extract the ZIP. In Altium Designer, open [Keychain_Project_Sanzhar_Seifullin.PrjPcb](hardware/Keychain_Project_Sanzhar_Seifullin.PrjPcb) inside the `hardware` folder.
-
-Altium looks for the `Schematics`, `PCB` and `Libraries` folders beside the project file. You can move the entire `hardware` folder anywhere as long as you keep its contents arranged as downloaded.
+Download or clone the repository and open [the Altium project](hardware/Keychain_Project_Sanzhar_Seifullin.PrjPcb). Keep the [schematics](hardware/Schematics), [PCB](hardware/PCB) and [libraries](hardware/Libraries) together under `hardware`.
 
 I completed this project with design feedback from HyTech Racing leads using the team’s keychain guide and component library.
