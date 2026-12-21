@@ -8,9 +8,19 @@ I designed a two-layer PCB in Altium Designer and hand-soldered the components. 
 
 ## Circuit design
 
-I split the schematic into [USB-C power](images/usb-c.png) and [timer and LEDs](images/timer.png). Each USB-C configuration pin has its own 5.1 kΩ pull-down so the board can draw power in either plug orientation. The data pins are unused.
+I split the circuit across two schematic sheets. Both share the same 5 V supply and ground.
+
+### USB-C power input
+
+Each USB-C configuration pin has its own 5.1 kΩ pull-down so the board can draw power in either plug orientation. The data pins are unused.
+
+![USB-C schematic showing separate 5.1 kΩ resistors on CC1 and CC2](images/usb-c.png)
+
+### LM555 timer and LEDs
 
 I chose the timing resistors and capacitor for a **3 Hz target with a 53% duty cycle**. The six LEDs share one current-limiting resistor. Two capacitors across the timer’s supply help keep the voltage steady as the LEDs switch.
+
+![LM555 timing circuit driving six parallel LEDs through a shared resistor](images/timer.png)
 
 [Timing calculations and component values](documentation/design.md)
 
@@ -26,6 +36,8 @@ Some traces split the bottom ground pour into isolated sections. I used vias to 
 
 ## Open the project
 
-Download or clone the repository and open [the Altium project](hardware/Keychain_Project_Sanzhar_Seifullin.PrjPcb). Keep the [schematics](hardware/Schematics), [PCB](hardware/PCB) and [libraries](hardware/Libraries) together under `hardware`.
+Clone the repository or download and extract the ZIP. In Altium Designer, open [Keychain_Project_Sanzhar_Seifullin.PrjPcb](hardware/Keychain_Project_Sanzhar_Seifullin.PrjPcb) inside the `hardware` folder.
+
+Altium looks for the `Schematics`, `PCB` and `Libraries` folders beside the project file. You can move the entire `hardware` folder anywhere as long as you keep its contents arranged as downloaded.
 
 I completed this project with design feedback from HyTech Racing leads using the team’s keychain guide and component library.
