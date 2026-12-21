@@ -1,5 +1,11 @@
 # USB-C LED Keychain | HyTech Racing Onboarding Project
 
+<p align="center">
+  <a href="https://github.com/sanzharsfln/led-keychain-pcb/raw/refs/heads/main/images/demo.mp4"><img src="images/demo.gif" width="270" alt="Plugging in the assembled USB-C keychain and watching the plus and minus LEDs flash"></a>
+  <br>
+  <a href="https://github.com/sanzharsfln/led-keychain-pcb/raw/refs/heads/main/images/demo.mp4">Watch the 6-second demo (MP4)</a>
+</p>
+
 I designed a two-layer PCB in Altium Designer and hand-soldered the components. The keychain runs on 5 V from USB-C and uses an LM555 timer to flash six amber LEDs together about three times a second.
 
 | Front · Altium render | Back · Altium render |
